@@ -65,6 +65,10 @@ layout: default
 - No me ha tocado ver ninguna compañía usando los 200 servicios, pero sí estos 25
 - Algunos de los servicios restantes son de nicho; es importante saber de su existencia
 - Hablar en detalle requiere más tiempo
+- Entender y hablar en términos de arquitecturas para la nube nativa
+- Muchos de estos 25 servicios son la base para otros servicios, a veces incluidos en un solo checkbox
+- Comprender las capas de servicios a partir de una base inicial
+- En realidad mi primer numero fue 52 servicios
 
 ---
 layout: section
@@ -476,9 +480,18 @@ AWS Secrets Manager helps you protect secrets needed to access your applications
 [https://aws.amazon.com/secrets-manager/getting-started/](https://aws.amazon.com/secrets-manager/getting-started/)
 
 ---
+transition: fade-out
+layout: section
+---
+
+# Conclusiones
+
+---
 layout: center
 ---
 
 # Gracias \!
+
+Preguntas?
 
 <!-- vim: set fenc=utf-8 spell spl=es_mx: -->
